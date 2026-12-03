@@ -1,7 +1,7 @@
 {
   "start_date": "2026-05-27",
   "initial_capital": 200000,
-  "capital": 114509.19233554405,
+  "capital": 103030.50462284827,
   "positions": {
     "2618": {
       "entry": 47.4,
@@ -9,8 +9,8 @@
       "sl": 43.8,
       "entry_date": "2026-11-17",
       "shares": 235.0,
-      "day_count": 10,
-      "current_price": 46.849998474121094
+      "day_count": 11,
+      "current_price": 46.75
     },
     "3661": {
       "entry": 3915.0,
@@ -18,8 +18,8 @@
       "sl": 3174.4,
       "entry_date": "2026-11-25",
       "shares": 4.0,
-      "day_count": 4,
-      "current_price": 3930.0
+      "day_count": 5,
+      "current_price": 4200.0
     },
     "1216": {
       "entry": 78.7,
@@ -27,8 +27,8 @@
       "sl": 71.9,
       "entry_date": "2026-11-26",
       "shares": 162.0,
-      "day_count": 3,
-      "current_price": 75.80000305175781
+      "day_count": 4,
+      "current_price": 76.69999694824219
     },
     "2610": {
       "entry": 21.8,
@@ -36,8 +36,8 @@
       "sl": 19.4,
       "entry_date": "2026-11-27",
       "shares": 649.0,
-      "day_count": 2,
-      "current_price": 21.850000381469727
+      "day_count": 3,
+      "current_price": 21.649999618530273
     },
     "2412": {
       "entry": 166.5,
@@ -45,8 +45,16 @@
       "sl": 154.0,
       "entry_date": "2026-11-27",
       "shares": 76.0,
-      "day_count": 2,
-      "current_price": 161.0
+      "day_count": 3,
+      "current_price": 159.5
+    },
+    "3044": {
+      "entry": 536.0,
+      "tp": 703.8,
+      "sl": 431.1,
+      "entry_date": "2026-12-03",
+      "shares": 21.0,
+      "day_count": 0
     }
   },
   "closed_trades": [
@@ -1769,6 +1777,13 @@
       "capital": 114509.0,
       "n_positions": 5,
       "n_closed_today": 0
+    },
+    {
+      "date": "2026-12-03",
+      "equity": 180671.0,
+      "capital": 103031.0,
+      "n_positions": 6,
+      "n_closed_today": 0
     }
   ],
   "daily_signals": [
@@ -3351,6 +3366,18 @@
         "6446",
         "2412",
         "1303"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "tickers": [
+        "3661",
+        "3044",
+        "6285",
+        "1303",
+        "6446",
+        "2603",
+        "2618"
       ]
     }
   ]
