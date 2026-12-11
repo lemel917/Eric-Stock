@@ -9,8 +9,8 @@
       "sl": 3174.4,
       "entry_date": "2026-11-25",
       "shares": 4.0,
-      "day_count": 9,
-      "current_price": 4050.0
+      "day_count": 10,
+      "current_price": 3820.0
     },
     "1216": {
       "entry": 78.7,
@@ -18,8 +18,8 @@
       "sl": 71.9,
       "entry_date": "2026-11-26",
       "shares": 162.0,
-      "day_count": 8,
-      "current_price": 78.0
+      "day_count": 9,
+      "current_price": 78.30000305175781
     },
     "2610": {
       "entry": 21.8,
@@ -27,8 +27,8 @@
       "sl": 19.4,
       "entry_date": "2026-11-27",
       "shares": 649.0,
-      "day_count": 7,
-      "current_price": 20.299999237060547
+      "day_count": 8,
+      "current_price": 21.100000381469727
     },
     "2412": {
       "entry": 166.5,
@@ -36,8 +36,8 @@
       "sl": 154.0,
       "entry_date": "2026-11-27",
       "shares": 76.0,
-      "day_count": 7,
-      "current_price": 167.0
+      "day_count": 8,
+      "current_price": 168.5
     },
     "3044": {
       "entry": 536.0,
@@ -45,8 +45,8 @@
       "sl": 431.1,
       "entry_date": "2026-12-03",
       "shares": 21.0,
-      "day_count": 4,
-      "current_price": 534.0
+      "day_count": 5,
+      "current_price": 480.5
     },
     "2395": {
       "entry": 673.0,
@@ -54,7 +54,8 @@
       "sl": 582.4,
       "entry_date": "2026-12-09",
       "shares": 17.0,
-      "day_count": 0
+      "day_count": 1,
+      "current_price": 659.0
     }
   },
   "closed_trades": [
@@ -1824,6 +1825,13 @@
       "capital": 101913.0,
       "n_positions": 6,
       "n_closed_today": 1
+    },
+    {
+      "date": "2026-12-11",
+      "equity": 177671.0,
+      "capital": 101913.0,
+      "n_positions": 6,
+      "n_closed_today": 0
     }
   ],
   "daily_signals": [
@@ -3463,6 +3471,18 @@
         "2603",
         "1216",
         "6446"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "tickers": [
+        "3661",
+        "2395",
+        "2412",
+        "2603",
+        "1216",
+        "6446",
+        "3044"
       ]
     }
   ]
