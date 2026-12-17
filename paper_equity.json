@@ -1,7 +1,7 @@
 {
   "start_date": "2026-05-27",
   "initial_capital": 200000,
-  "capital": 101913.4311792772,
+  "capital": 91697.3740542885,
   "positions": {
     "3661": {
       "entry": 3915.0,
@@ -9,8 +9,8 @@
       "sl": 3174.4,
       "entry_date": "2026-11-25",
       "shares": 4.0,
-      "day_count": 13,
-      "current_price": 4495.0
+      "day_count": 14,
+      "current_price": 4480.0
     },
     "1216": {
       "entry": 78.7,
@@ -18,8 +18,8 @@
       "sl": 71.9,
       "entry_date": "2026-11-26",
       "shares": 162.0,
-      "day_count": 12,
-      "current_price": 77.0
+      "day_count": 13,
+      "current_price": 76.4000015258789
     },
     "2610": {
       "entry": 21.8,
@@ -27,8 +27,8 @@
       "sl": 19.4,
       "entry_date": "2026-11-27",
       "shares": 649.0,
-      "day_count": 11,
-      "current_price": 21.450000762939453
+      "day_count": 12,
+      "current_price": 21.649999618530273
     },
     "2412": {
       "entry": 166.5,
@@ -36,8 +36,8 @@
       "sl": 154.0,
       "entry_date": "2026-11-27",
       "shares": 76.0,
-      "day_count": 11,
-      "current_price": 172.5
+      "day_count": 12,
+      "current_price": 171.0
     },
     "3044": {
       "entry": 536.0,
@@ -45,8 +45,8 @@
       "sl": 431.1,
       "entry_date": "2026-12-03",
       "shares": 21.0,
-      "day_count": 8,
-      "current_price": 492.0
+      "day_count": 9,
+      "current_price": 534.0
     },
     "2395": {
       "entry": 673.0,
@@ -54,8 +54,16 @@
       "sl": 582.4,
       "entry_date": "2026-12-09",
       "shares": 17.0,
-      "day_count": 4,
-      "current_price": 688.0
+      "day_count": 5,
+      "current_price": 706.0
+    },
+    "2345": {
+      "entry": 1830.0,
+      "tp": 2427.2,
+      "sl": 1456.7,
+      "entry_date": "2026-12-17",
+      "shares": 6.0,
+      "day_count": 0
     }
   },
   "closed_trades": [
@@ -1853,6 +1861,13 @@
       "capital": 101913.0,
       "n_positions": 6,
       "n_closed_today": 0
+    },
+    {
+      "date": "2026-12-17",
+      "equity": 183237.0,
+      "capital": 91697.0,
+      "n_positions": 7,
+      "n_closed_today": 0
     }
   ],
   "daily_signals": [
@@ -3535,6 +3550,18 @@
         "2412",
         "3045",
         "1216"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "tickers": [
+        "2345",
+        "6285",
+        "3661",
+        "2395",
+        "3044",
+        "3035",
+        "3533"
       ]
     }
   ]
