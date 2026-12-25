@@ -1,25 +1,16 @@
 {
   "start_date": "2026-05-27",
   "initial_capital": 200000,
-  "capital": 122336.82823840868,
+  "capital": 132403.9163884087,
   "positions": {
-    "3044": {
-      "entry": 536.0,
-      "tp": 703.8,
-      "sl": 431.1,
-      "entry_date": "2026-12-03",
-      "shares": 21.0,
-      "day_count": 14,
-      "current_price": 476.5
-    },
     "2345": {
       "entry": 1830.0,
       "tp": 2427.2,
       "sl": 1456.7,
       "entry_date": "2026-12-17",
       "shares": 6.0,
-      "day_count": 5,
-      "current_price": 1495.0
+      "day_count": 6,
+      "current_price": 1590.0
     },
     "1519": {
       "entry": 617.0,
@@ -27,8 +18,8 @@
       "sl": 525.2,
       "entry_date": "2026-12-21",
       "shares": 20.0,
-      "day_count": 3,
-      "current_price": 590.0
+      "day_count": 4,
+      "current_price": 611.0
     },
     "2395": {
       "entry": 853.0,
@@ -36,8 +27,8 @@
       "sl": 745.9,
       "entry_date": "2026-12-22",
       "shares": 18.0,
-      "day_count": 2,
-      "current_price": 813.0
+      "day_count": 3,
+      "current_price": 807.0
     },
     "6285": {
       "entry": 277.0,
@@ -45,8 +36,8 @@
       "sl": 231.5,
       "entry_date": "2026-12-22",
       "shares": 49.0,
-      "day_count": 2,
-      "current_price": 282.0
+      "day_count": 3,
+      "current_price": 278.5
     }
   },
   "closed_trades": [
@@ -901,6 +892,18 @@
       "entry_date": "2026-12-09",
       "exit_date": "2026-12-22",
       "days_held": 8
+    },
+    {
+      "ticker": "3044",
+      "entry": 536.0,
+      "exit": 482.0,
+      "shares": 21.0,
+      "pnl": -1216.0,
+      "pnl_pct": -10.07,
+      "reason": "TIME",
+      "entry_date": "2026-12-03",
+      "exit_date": "2026-12-25",
+      "days_held": 15
     }
   ],
   "equity_curve": [
@@ -1946,6 +1949,13 @@
       "capital": 122337.0,
       "n_positions": 5,
       "n_closed_today": 0
+    },
+    {
+      "date": "2026-12-25",
+      "equity": 182336.0,
+      "capital": 132404.0,
+      "n_positions": 4,
+      "n_closed_today": 1
     }
   ],
   "daily_signals": [
@@ -3700,6 +3710,18 @@
         "2379",
         "3036",
         "3661"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "tickers": [
+        "6285",
+        "2395",
+        "1519",
+        "3036",
+        "6446",
+        "2379",
+        "3533"
       ]
     }
   ]
