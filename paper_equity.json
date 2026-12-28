@@ -1,7 +1,7 @@
 {
   "start_date": "2026-05-27",
   "initial_capital": 200000,
-  "capital": 132403.9163884087,
+  "capital": 119131.41679984363,
   "positions": {
     "2345": {
       "entry": 1830.0,
@@ -9,7 +9,7 @@
       "sl": 1456.7,
       "entry_date": "2026-12-17",
       "shares": 6.0,
-      "day_count": 6,
+      "day_count": 7,
       "current_price": 1590.0
     },
     "1519": {
@@ -18,7 +18,7 @@
       "sl": 525.2,
       "entry_date": "2026-12-21",
       "shares": 20.0,
-      "day_count": 4,
+      "day_count": 5,
       "current_price": 611.0
     },
     "2395": {
@@ -27,7 +27,7 @@
       "sl": 745.9,
       "entry_date": "2026-12-22",
       "shares": 18.0,
-      "day_count": 3,
+      "day_count": 4,
       "current_price": 807.0
     },
     "6285": {
@@ -36,8 +36,16 @@
       "sl": 231.5,
       "entry_date": "2026-12-22",
       "shares": 49.0,
-      "day_count": 3,
+      "day_count": 4,
       "current_price": 278.5
+    },
+    "6446": {
+      "entry": 1440.0,
+      "tp": 1750.0,
+      "sl": 1246.2,
+      "entry_date": "2026-12-28",
+      "shares": 9.0,
+      "day_count": 0
     }
   },
   "closed_trades": [
@@ -1956,6 +1964,13 @@
       "capital": 132404.0,
       "n_positions": 4,
       "n_closed_today": 1
+    },
+    {
+      "date": "2026-12-28",
+      "equity": 182024.0,
+      "capital": 119131.0,
+      "n_positions": 5,
+      "n_closed_today": 0
     }
   ],
   "daily_signals": [
@@ -3721,6 +3736,18 @@
         "3036",
         "6446",
         "2379",
+        "3533"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "tickers": [
+        "6285",
+        "2395",
+        "6446",
+        "1519",
+        "3036",
+        "3661",
         "3533"
       ]
     }
